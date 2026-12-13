@@ -1,6 +1,6 @@
 # cheptoyek.com
 
-Personal site - React 19, Vite, Tailwind v4. Static, no backend, no database.
+Personal site - React 19, Vite, Tailwind v4. Static, no backend, no database..
 
 The system it runs on is documented, with an interactive diagram, at
 [`/architecture`](https://cheptoyek.com/architecture). That page is the
